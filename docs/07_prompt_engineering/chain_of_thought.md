@@ -1,3 +1,8 @@
+---
+sidebar_position: 4
+sidebar_label: "Chain-of-Thought Prompting"
+---
+
 # Chain-of-Thought Prompting
 
 ## Overview

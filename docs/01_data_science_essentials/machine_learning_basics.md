@@ -1,3 +1,8 @@
+---
+sidebar_position: 6
+sidebar_label: "Machine Learning Basics"
+---
+
 # Machine Learning Basics
 
 ## Overview

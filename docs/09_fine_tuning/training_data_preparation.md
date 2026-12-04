@@ -1,3 +1,8 @@
+---
+sidebar_position: 4
+sidebar_label: "Training Data Preparation"
+---
+
 # Training Data Preparation
 
 ## Overview

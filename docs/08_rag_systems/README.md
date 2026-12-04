@@ -1,3 +1,8 @@
+---
+sidebar_position: 1
+sidebar_label: "Overview"
+---
+
 # RAG Systems (Retrieval-Augmented Generation)
 
 ## Overview

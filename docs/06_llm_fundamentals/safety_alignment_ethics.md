@@ -1,5 +1,6 @@
 ---
-sidebar_position: 6
+sidebar_position: 7
+sidebar_label: "Safety, Alignment, and Ethics"
 ---
 
 # Safety, Alignment, and Ethics

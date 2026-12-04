@@ -1,3 +1,8 @@
+---
+sidebar_position: 2
+sidebar_label: "Prompt Engineering"
+---
+
 # Fundamentals of Prompt Engineering
 
 ## Overview

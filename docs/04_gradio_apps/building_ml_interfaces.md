@@ -1,3 +1,8 @@
+---
+sidebar_position: 4
+sidebar_label: "ML Model Interfaces"
+---
+
 # Building ML Model Interfaces
 
 ## Overview

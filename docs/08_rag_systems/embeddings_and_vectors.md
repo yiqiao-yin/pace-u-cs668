@@ -1,3 +1,8 @@
+---
+sidebar_position: 3
+sidebar_label: "Embeddings and Vector Representations"
+---
+
 # Embeddings and Vector Representations
 
 ## Overview

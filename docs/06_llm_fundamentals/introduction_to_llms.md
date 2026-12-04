@@ -1,3 +1,8 @@
+---
+sidebar_position: 2
+sidebar_label: "Large Language Models"
+---
+
 # Introduction to Large Language Models
 
 ## Overview

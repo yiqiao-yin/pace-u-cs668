@@ -1,3 +1,8 @@
+---
+sidebar_position: 3
+sidebar_label: "Neural Networks"
+---
+
 # Building Neural Networks
 
 ## Overview

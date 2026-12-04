@@ -1,3 +1,8 @@
+---
+sidebar_position: 3
+sidebar_label: "Data Visualization"
+---
+
 # Data Visualization
 
 ## Overview

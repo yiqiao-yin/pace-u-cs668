@@ -1,3 +1,8 @@
+---
+sidebar_position: 4
+sidebar_label: "Machine Learning Dashboards"
+---
+
 # Machine Learning Dashboards
 
 ## Overview

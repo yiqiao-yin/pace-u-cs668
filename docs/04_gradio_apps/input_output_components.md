@@ -1,3 +1,8 @@
+---
+sidebar_position: 3
+sidebar_label: "Input and Output Components"
+---
+
 # Input and Output Components
 
 ## Overview

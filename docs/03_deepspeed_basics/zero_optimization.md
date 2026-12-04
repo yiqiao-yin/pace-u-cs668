@@ -1,3 +1,8 @@
+---
+sidebar_position: 3
+sidebar_label: "ZeRO Optimization Stages"
+---
+
 # ZeRO Optimization Stages
 
 ## Overview

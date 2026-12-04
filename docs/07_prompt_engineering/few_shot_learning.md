@@ -1,3 +1,8 @@
+---
+sidebar_position: 3
+sidebar_label: "Few-Shot Learning"
+---
+
 # Few-Shot Learning
 
 ## Overview

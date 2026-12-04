@@ -1,3 +1,8 @@
+---
+sidebar_position: 3
+sidebar_label: "Tool Use and Function Calling"
+---
+
 # Tool Use and Function Calling
 
 ## Overview

@@ -1,3 +1,8 @@
+---
+sidebar_position: 3
+sidebar_label: "Parameter-Efficient Fine-Tuning"
+---
+
 # Parameter-Efficient Fine-Tuning (PEFT)
 
 ## Overview

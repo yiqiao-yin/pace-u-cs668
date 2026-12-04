@@ -1,5 +1,6 @@
 ---
-sidebar_position: 4
+sidebar_position: 5
+sidebar_label: "Inference Parameters and Sampling"
 ---
 
 # Inference Parameters and Sampling

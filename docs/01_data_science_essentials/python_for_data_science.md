@@ -1,3 +1,8 @@
+---
+sidebar_position: 2
+sidebar_label: "Python for Data Science"
+---
+
 # Python for Data Science
 
 ## Overview

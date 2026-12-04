@@ -1,3 +1,8 @@
+---
+sidebar_position: 5
+sidebar_label: "Exploratory Data Analysis"
+---
+
 # Exploratory Data Analysis (EDA)
 
 ## Overview

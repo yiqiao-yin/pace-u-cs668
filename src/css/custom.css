@@ -1,90 +1,251 @@
 /**
- * Any CSS included here will be global. The classic template
- * bundles Infima by default. Infima is a CSS framework designed to
- * work well for content-centric websites.
+ * CS668 course site — dark-only theme.
+ * Pure black canvas, white body copy, purple accent. Light mode is disabled
+ * in docusaurus.config.ts, so only the dark palette needs defining.
  */
 
-/* You can override the default Infima variables here. */
-:root {
-  --ifm-color-primary: #2e8555;
-  --ifm-color-primary-dark: #29784c;
-  --ifm-color-primary-darker: #277148;
-  --ifm-color-primary-darkest: #205d3b;
-  --ifm-color-primary-light: #33925d;
-  --ifm-color-primary-lighter: #359962;
-  --ifm-color-primary-lightest: #3cad6e;
-  --ifm-code-font-size: 95%;
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
-}
-
-/* For readability concerns, you should choose a lighter palette in dark mode. */
+:root,
 [data-theme='dark'] {
-  --ifm-color-primary: #25c2a0;
-  --ifm-color-primary-dark: #21af90;
-  --ifm-color-primary-darker: #1fa588;
-  --ifm-color-primary-darkest: #1a8870;
-  --ifm-color-primary-light: #29d5b0;
-  --ifm-color-primary-lighter: #32d8b4;
-  --ifm-color-primary-lightest: #4fddbf;
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+  /* Accent */
+  --ifm-color-primary: #b98cff;
+  --ifm-color-primary-dark: #a66fff;
+  --ifm-color-primary-darker: #9c60ff;
+  --ifm-color-primary-darkest: #7c2eff;
+  --ifm-color-primary-light: #cca9ff;
+  --ifm-color-primary-lighter: #d6b8ff;
+  --ifm-color-primary-lightest: #f0e4ff;
+
+  /* Canvas */
+  --ifm-background-color: #000000;
+  --ifm-background-surface-color: #0b0b0d;
+  --ifm-navbar-background-color: rgba(0, 0, 0, 0.85);
+  --ifm-footer-background-color: #000000;
+  --ifm-dropdown-background-color: #101013;
+
+  /* Type */
+  --ifm-font-color-base: #ffffff;
+  --ifm-heading-color: #ffffff;
+  --ifm-navbar-link-color: #e8e8ea;
+  --ifm-link-color: var(--ifm-color-primary);
+  --ifm-font-family-base: system-ui, -apple-system, 'Segoe UI', Roboto,
+    'Helvetica Neue', Arial, sans-serif;
+
+  /* Structure */
+  --ifm-toc-border-color: #1e1e22;
+  --ifm-hr-border-color: #1e1e22;
+  --ifm-table-border-color: #26262b;
+  --ifm-blockquote-color: #c9c9ce;
+  --ifm-blockquote-border-color: var(--ifm-color-primary);
+
+  /* Code */
+  --ifm-code-background: #131317;
+  --ifm-code-font-size: 95%;
+  --ifm-pre-background: #0d0d10;
+  --docusaurus-highlighted-code-line-bg: #2a2a31;
+
+  --ifm-scrollbar-track-background-color: #000;
+  --ifm-scrollbar-thumb-background-color: #2a2a31;
 }
 
-/* Custom styles for the course */
-.hero {
-  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+html,
+body {
+  background-color: #000000;
+  color: #ffffff;
 }
 
-.hero__title {
-  font-size: 3rem;
-  color: #ffffff !important;
+/* Docusaurus paints a few surfaces from their own vars; pin them to black. */
+.navbar {
+  border-bottom: 1px solid #1a1a1e;
+  backdrop-filter: blur(10px);
 }
 
-.hero__subtitle {
-  font-size: 1.5rem;
-  opacity: 0.9;
-  color: #ffffff !important;
+.menu,
+.theme-doc-sidebar-container,
+aside[class^='docSidebarContainer'] {
+  background-color: #000000;
+  border-right: 1px solid #1a1a1e;
 }
 
-/* Ensure hero text is white in dark mode */
-[data-theme='dark'] .hero__title,
-[data-theme='dark'] .hero__subtitle {
-  color: #ffffff !important;
+.footer {
+  border-top: 1px solid #1a1a1e;
+}
+
+.main-wrapper {
+  background-color: #000000;
+}
+
+/* Headings a touch tighter than Infima's default. */
+.markdown h1 {
+  font-size: 2.25rem;
+  letter-spacing: -0.02em;
+}
+.markdown h2 {
+  font-size: 1.6rem;
+  letter-spacing: -0.01em;
+  border-bottom: 1px solid #1a1a1e;
+  padding-bottom: 0.3rem;
+  margin-top: 2.5rem;
+}
+.markdown h3 {
+  font-size: 1.2rem;
+}
+
+/* Sidebar: dim inactive, bright active. */
+.menu__link {
+  color: #b6b6bd;
+  font-size: 0.95rem;
+}
+.menu__link:hover {
+  color: #ffffff;
+  background-color: #121216;
+}
+.menu__link--active {
+  color: #ffffff;
+  background-color: #17171c;
+}
+
+/* Tables — the syllabus and the two rubrics lean on these heavily, and the
+   rubric cells are long, so let them breathe and wrap. */
+.markdown table {
+  display: table;
+  width: 100%;
+  border-collapse: collapse;
+}
+.markdown table thead tr {
+  background-color: #101014;
+  border-bottom: 2px solid #26262b;
+}
+.markdown table tr:nth-child(2n) {
+  background-color: #0a0a0c;
+}
+.markdown table th,
+.markdown table td {
+  padding: 0.75rem;
+  vertical-align: top;
 }
 
 /* Code blocks */
-.prism-code {
-  font-size: 0.9rem;
+.markdown code {
+  border: 1px solid #26262b;
 }
 
-/* Module cards */
-.module-card {
+/* Images */
+.markdown img {
+  max-width: 100%;
+  height: auto;
   border-radius: 8px;
-  padding: 1.5rem;
-  margin-bottom: 1rem;
-  transition: transform 0.2s, box-shadow 0.2s;
+}
+.image-container {
+  display: flex;
+  justify-content: center;
+  margin: 1.5rem 0;
 }
 
-.module-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+/* KaTeX: inherit white, and let long display equations scroll instead of
+   overflowing the content column. */
+.katex {
+  color: #ffffff;
+  font-size: 1.05em;
+}
+.katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.5rem 0;
 }
 
-/* Better table styling */
-table {
-  display: table;
-  width: 100%;
+/* ---------------------------------------------------------------------------
+   Mermaid — house style.
+
+   Layout, fills and type come from `themeConfig.mermaid` in
+   docusaurus.config.ts (ELK layout, dark-purple boxes, white labels, grey
+   edges). What is left to CSS is what Mermaid's theme variables cannot
+   express: forcing every edge grey regardless of diagram type, and keeping
+   dashed/dotted strokes visible on black.
+   --------------------------------------------------------------------------- */
+.docusaurus-mermaid-container {
+  overflow-x: auto;
+  margin: 1.5rem 0;
+  text-align: center;
 }
 
-th, td {
-  padding: 0.75rem;
+.docusaurus-mermaid-container svg {
+  max-width: 100%;
+  height: auto;
+  background: transparent;
 }
 
-/* Sidebar styling */
-.menu__link {
-  font-size: 0.95rem;
+/* Edges: grey, and thick enough that a dotted line still reads. Mermaid emits
+   its own stroke-dasharray for `-.->`, so only the colour and width are set
+   here — never the dash pattern, or every edge would look the same. */
+.docusaurus-mermaid-container .edgePath path,
+.docusaurus-mermaid-container .flowchart-link,
+.docusaurus-mermaid-container .relation,
+.docusaurus-mermaid-container .transition,
+.docusaurus-mermaid-container .messageLine0,
+.docusaurus-mermaid-container .messageLine1 {
+  stroke: #9a9aa4 !important;
+  stroke-width: 1.7px;
 }
 
-/* Footer */
-.footer {
-  background: #1a1a2e;
+.docusaurus-mermaid-container .marker,
+.docusaurus-mermaid-container marker path {
+  fill: #9a9aa4 !important;
+  stroke: #9a9aa4 !important;
+}
+
+/* Node, cluster and edge labels stay white on every diagram type. */
+.docusaurus-mermaid-container .nodeLabel,
+.docusaurus-mermaid-container .edgeLabel,
+.docusaurus-mermaid-container .cluster-label,
+.docusaurus-mermaid-container .label text,
+.docusaurus-mermaid-container text.actor,
+.docusaurus-mermaid-container .messageText,
+.docusaurus-mermaid-container .loopText,
+.docusaurus-mermaid-container .noteText {
+  fill: #ffffff !important;
+  color: #ffffff !important;
+}
+
+/* Edge labels sit on the page, not on a white chip. */
+.docusaurus-mermaid-container .edgeLabel rect,
+.docusaurus-mermaid-container .labelBkg {
+  fill: #0d0d10 !important;
+  background-color: #0d0d10 !important;
+  opacity: 0.92;
+}
+
+/* The three purple fills diagrams select between with `classDef`. See
+   CLAUDE.md for when to use which. */
+.docusaurus-mermaid-container .shade1 > rect,
+.docusaurus-mermaid-container .shade1 > polygon,
+.docusaurus-mermaid-container .shade1 > circle,
+.docusaurus-mermaid-container .shade1 > ellipse,
+.docusaurus-mermaid-container .shade1 > path {
+  fill: #2a1840 !important;
+  stroke: #6d4aa8 !important;
+}
+.docusaurus-mermaid-container .shade2 > rect,
+.docusaurus-mermaid-container .shade2 > polygon,
+.docusaurus-mermaid-container .shade2 > circle,
+.docusaurus-mermaid-container .shade2 > ellipse,
+.docusaurus-mermaid-container .shade2 > path {
+  fill: #3b2259 !important;
+  stroke: #7c4dcc !important;
+}
+.docusaurus-mermaid-container .shade3 > rect,
+.docusaurus-mermaid-container .shade3 > polygon,
+.docusaurus-mermaid-container .shade3 > circle,
+.docusaurus-mermaid-container .shade3 > ellipse,
+.docusaurus-mermaid-container .shade3 > path {
+  fill: #4d2d73 !important;
+  stroke: #9268e0 !important;
+}
+
+/* Subgraph containers: darkest of the ramp, so nodes sit on top of them. */
+.docusaurus-mermaid-container .cluster rect {
+  fill: #160d20 !important;
+  stroke: #4a2f73 !important;
+  stroke-width: 1.2px;
+  rx: 8px;
+  ry: 8px;
 }

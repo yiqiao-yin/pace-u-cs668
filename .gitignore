@@ -1,23 +1,49 @@
-# Dependencies
+# =============================================================================
+# SECRETS — never commit these. `.env.example` templates are safe and tracked.
+# =============================================================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa
+id_ed25519
+secrets.json
+credentials.json
+
+# Docusaurus / Node
 /node_modules
-
-# Production
 /build
-
-# Generated files
-.docusaurus
+/.docusaurus
 .cache-loader
-
-# Misc
-.DS_Store
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
-
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# LaTeX build output — the paper and poster are written in Overleaf, but the
+# .tex sources are sometimes compiled locally too.
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
 
 # IDE
 .idea/
@@ -25,12 +51,6 @@ yarn-error.log*
 *.swp
 *.swo
 
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
-.Python
-venv/
-.venv/
-*.egg-info/
-dist/
+# OS
+.DS_Store
+Thumbs.db

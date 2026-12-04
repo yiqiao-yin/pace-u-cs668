@@ -1,3 +1,8 @@
+---
+sidebar_position: 2
+sidebar_label: "Fine-Tuning"
+---
+
 # Introduction to Fine-Tuning
 
 ## Overview
